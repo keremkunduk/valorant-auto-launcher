@@ -1,9 +1,12 @@
-As explained in project description, this project automates the process of launching valorant thanks to the python image search.
+# Valorant Auto Launcher
+This project automates the process of launching Valorant using python image search.
 
-you probably need to change 'oyna.png' and 'guncelle.png' with your own screenshot of play button to make it work
+You will need to replace `oyna.png`(your play button screenshot) and `guncelle.png`(update button screenshot but not necessary if your auto updates are turned on) with your own screenshots to make it work.
 
-How it works:
-  1) Runs the provided valorant shortcut to activate riot client with valorant configs
-  2) Starts image search until the play button appears
-  3) Detects buttons position and auto clicks
-  then quits
+### >Note: Don't forget to unpack the compressed file before changing the files and running it.
+
+## How it works:
+  1. Runs the Valorant shortcut that's already provided inside the compressed file to activate Riot Client with valorant configs
+  2. Runs an image search process until the play button appears
+  3. Detects button position, clicks automatically
+  then terminates itself so won't use any resources in background
