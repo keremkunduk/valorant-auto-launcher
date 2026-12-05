@@ -11,4 +11,4 @@ You will need to replace `oyna.png` (your play button screenshot) and `guncelle.
   3. Detects button position, clicks automatically
   4. Then terminates itself so it doesn't use any resources in the background
 
-I wrote it for myself and have been using it with no problems since then, but I cannot give any guarantee that it won't create any problems in the future. But since it doesn't affect anything related to in-game files or the game itself, it should be fine
+I wrote it for myself and have been using it with no problems since then, but I cannot give any guarantee that it won't create any problems in the future. However since it doesn't affect anything related to in-game files or the game itself, it should be fine
